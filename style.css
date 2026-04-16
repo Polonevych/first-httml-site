@@ -1,0 +1,104 @@
+*{
+    box-sizing: border-box;
+    width: 100%;
+}
+body{
+    font-family: "Manrope";
+}
+header{
+    display: flex;
+   
+  width: 99%;
+  height: 10%;
+  justify-content: space-between;
+  
+}
+a{
+    display: flex;
+    text-decoration: none;
+    width: 100%;
+    
+    
+    
+
+    
+}
+ul{
+    
+    display: flex;
+    justify-content: space-between;
+    
+    
+    color: black;
+    
+
+    
+}
+li{
+    
+    display: flex;
+   font: "Manrope";
+   
+   width: 10%;
+    
+}
+li:hover{
+    color: blue;
+    cursor: pointer;
+    
+}
+.logo:hover{
+    width: 100px;
+    cursor: pointer;
+}
+nav{
+    width: 50%;
+   
+    
+    
+}
+.logo{
+    width: 5%;
+   
+    display: flex;
+}
+.character{
+      display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    height: 900px;
+    
+    background: linear-gradient(darkred, white);
+    position: relative;
+
+    
+    
+}
+.character-select{
+    display: flex;
+    
+    width: 35%;
+    
+}
+.chr{
+    flex-direction: column;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.about-character{
+    display: flex;
+    justify-content: end;
+    position:relative ;
+    align-items: center;
+    font-size: 15pt;
+    width: 90%;
+    
+}
+section{
+    display: flex;
+    width: 100%;
+}

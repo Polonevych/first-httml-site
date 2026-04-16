@@ -1,0 +1,40 @@
+@media screen and (max-width: 1000px) {
+  .character {
+    width: 60%;
+    height: 500px;
+  }
+
+  .about-character {
+    width: 60%;
+    font-size: 10pt;
+  }
+
+  header {
+    width: 50%;
+  }
+  .logo{
+    width: 30%;
+  }
+}
+@media screen and (max-width: 840px) {
+    ul{
+        display: flex;
+        flex-direction: column;
+    }
+    .about-character{
+        font-size: 6pt;
+    }
+    .character{
+        height: auto;
+    }
+    .character-select{
+        height: auto;
+        font-size: 8pt;
+    }
+    
+}
+@media screen and (max-width: 600px){
+    .about-character{
+        font-size: 3pt;
+    }
+}
